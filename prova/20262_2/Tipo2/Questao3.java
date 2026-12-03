@@ -14,6 +14,9 @@ public class Questao3 {
     
         // Se n for ímpar, ignora n e continua a recursão.
         return multiplicaPares(n - 1);
+
+        //Outra forma de fazer mais simples, talvez
+        //return (n % 2 == 0 ? n : 1) * multiplicaPares(n - 1);
     }
 
     public static void main(String[] args) {
