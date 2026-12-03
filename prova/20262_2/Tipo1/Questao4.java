@@ -60,11 +60,10 @@ public class Questao4 {
         Funcionario[] funcionarios = { administrativo, vendedor };
 
         for (Funcionario funcionario : funcionarios) {
-            System.out.printf(
-                "%s: R$ %.2f%n",
+            IO.println("%s: R$ %.2f".formatted(
                 funcionario.getNome(),
                 funcionario.calcularRemuneracao()
-            );
+            ));
         }
     }
 }

@@ -7,10 +7,9 @@ interface Pagavel {
 class PagamentoPix implements Pagavel {
 
     public void pagar(double valor) {
-        System.out.printf(
-            "Pagamento de R$ %.2f realizado via PIX%n",
+        IO.println("Pagamento de R$ %.2f realizado via PIX".formatted(
             valor
-        );
+        ));
     }
 }
 
@@ -18,10 +17,9 @@ class PagamentoPix implements Pagavel {
 class PagamentoCartao implements Pagavel {
 
     public void pagar(double valor) {
-        System.out.printf(
-            "Pagamento de R$ %.2f realizado com cartão de crédito%n",
+        IO.println("Pagamento de R$ %.2f realizado com cartão de crédito".formatted(
             valor
-        );
+        ));
     }
 }
 

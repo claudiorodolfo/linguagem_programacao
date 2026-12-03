@@ -9,11 +9,11 @@ interface Controlavel {
 class Televisao implements Controlavel {
 
     public void ligar() {
-        System.out.println("Televisão ligada");
+        IO.println("Televisão ligada");
     }
 
     public void desligar() {
-        System.out.println("Televisão desligada");
+        IO.println("Televisão desligada");
     }
 }
 
@@ -21,11 +21,11 @@ class Televisao implements Controlavel {
 class ArCondicionado implements Controlavel {
 
     public void ligar() {
-        System.out.println("Ar-condicionado ligado");
+        IO.println("Ar-condicionado ligado");
     }
 
     public void desligar() {
-        System.out.println("Ar-condicionado desligado");
+        IO.println("Ar-condicionado desligado");
     }
 }
 

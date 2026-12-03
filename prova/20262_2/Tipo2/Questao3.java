@@ -1,21 +1,23 @@
 public class Questao3 {
 
-    public int produtoPares(int n) {
-        if (n < 2) {
+    public int multiplicaPares(int n) {
+
+        // Caso base: não existem números pares positivos até zero.
+        if (n <= 0) {
             return 1;
         }
-
-        int fator = 1;
-
+    
+        // Se n for par, multiplica pelo resultado da chamada recursiva.
         if (n % 2 == 0) {
-            fator = n;
+            return n * multiplicaPares(n - 1);
         }
-
-        return fator * produtoPares(n - 1);
+    
+        // Se n for ímpar, ignora n e continua a recursão.
+        return multiplicaPares(n - 1);
     }
 
     public static void main(String[] args) {
         Questao3 q3 = new Questao3();
-        System.out.println(q3.produtoPares(6));
+        IO.println(q3.multiplicaPares(6));
     }
 }

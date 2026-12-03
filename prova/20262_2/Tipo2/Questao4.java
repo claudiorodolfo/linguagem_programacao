@@ -53,11 +53,10 @@ public class Questao4 {
         Veiculo[] veiculos = { carro, motocicleta };
 
         for (Veiculo veiculo : veiculos) {
-            System.out.printf(
-                "%s: R$ %.2f%n",
+            IO.println("%s: R$ %.2f".formatted(
                 veiculo.getModelo(),
                 veiculo.calcularDiaria()
-            );
+            ));
         }
     }
 }
