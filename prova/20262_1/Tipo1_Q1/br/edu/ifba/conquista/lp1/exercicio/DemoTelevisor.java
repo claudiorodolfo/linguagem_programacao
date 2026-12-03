@@ -1,3 +1,9 @@
+//Para posicionar na pasta correta
+//cd "prova/20262_1/Tipo1_Q1"
+//Para compilar
+//javac -d bin br/edu/ifba/conquista/lp1/exercicio/*.java br/edu/ifba/conquista/lp1/exercicio/modelo/*.java
+//Para rodar
+//java -cp bin br.edu.ifba.conquista.lp1.exercicio.DemoTelevisor
 package br.edu.ifba.conquista.lp1.exercicio;
 
 import br.edu.ifba.conquista.lp1.exercicio.modelo.Televisor;
@@ -30,6 +36,4 @@ public class DemoTelevisor {
         System.out.println("Canal: " + tv2.consultarCanal());
         System.out.println("Volume: " + tv2.consultarVolume());
     }
-} {
-    
 }

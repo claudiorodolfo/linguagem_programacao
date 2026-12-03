@@ -36,6 +36,7 @@ public class ContaCorrente {
 
         if (nome == null || nome.isBlank()) {
             System.out.println("Nome inválido.");
+            return;
         }
 
         this.nomeCorrentista = nome;
@@ -45,6 +46,7 @@ public class ContaCorrente {
 
         if (valor <= 0) {
             System.out.println("O valor do depósito deve ser positivo.");
+            return;
         }
 
         saldo += valor;

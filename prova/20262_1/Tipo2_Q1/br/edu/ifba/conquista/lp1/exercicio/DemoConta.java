@@ -1,3 +1,9 @@
+//Para posicionar na pasta correta
+//cd "prova/20262_1/Tipo2_Q1"
+//Para compilar
+//javac -d bin br/edu/ifba/conquista/lp1/exercicio/DemoConta.java br/edu/ifba/conquista/lp1/exercicio/modelo/ContaCorrente.java
+//Para rodar
+//java -cp bin br.edu.ifba.conquista.lp1.exercicio.DemoConta
 package br.edu.ifba.conquista.lp1.exercicio;
 
 import br.edu.ifba.conquista.lp1.exercicio.modelo.ContaCorrente;
